@@ -1,0 +1,142 @@
+:root {
+  color-scheme: dark;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #121417;
+  color: #f6f7f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+.app-shell,
+.ar-root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+}
+
+.app-shell {
+  position: relative;
+  background: #121417;
+}
+
+.setup-panel {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 5;
+  width: min(92vw, 420px);
+  transform: translate(-50%, -50%);
+  display: grid;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  background: rgba(18, 20, 23, 0.92);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.38);
+}
+
+.setup-panel.is-hidden {
+  display: none;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 26px;
+  line-height: 1.12;
+}
+
+p {
+  margin-top: 8px;
+  color: #cbd3dc;
+  line-height: 1.45;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  color: #d9e0e8;
+  font-size: 14px;
+}
+
+select,
+button {
+  min-height: 44px;
+  border-radius: 6px;
+  font: inherit;
+}
+
+select {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 0 12px;
+  background: #20262c;
+  color: #ffffff;
+}
+
+button {
+  border: 0;
+  padding: 0 18px;
+  background: #21c68b;
+  color: #08130f;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.68;
+}
+
+.status {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  z-index: 4;
+  transform: translateX(-50%);
+  width: min(92vw, 360px);
+  min-height: 38px;
+  display: grid;
+  place-items: center;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: rgba(18, 20, 23, 0.82);
+  color: #ffffff;
+  font-size: 14px;
+  text-align: center;
+}
+
+.next-button {
+  position: absolute;
+  right: 20px;
+  bottom: 24px;
+  z-index: 4;
+  min-width: 132px;
+  padding: 0 16px;
+  background: #f4dd7a;
+  color: #1c1500;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+}
+
+.ar-root {
+  position: fixed;
+  inset: 0;
+}
+
+.mindar-ui-overlay,
+.mindar-ui-loading,
+.mindar-ui-scanning,
+.mindar-ui-error {
+  z-index: 3;
+}
